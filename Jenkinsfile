@@ -42,5 +42,10 @@ pipeline {
                 sh 'terraform plan -input=false'
             }
         }
+        stage('Terraform Apply') {
+            steps{
+                sh 'terraform apply -input=false'
+            }
+        }
     }
 }
