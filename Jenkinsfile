@@ -44,7 +44,7 @@ pipeline {
         }
         stage('Terraform Apply') {
             steps{
-                sh 'terraform apply -input=false'
+                sh 'terraform apply -input=false -auto-approve'
             }
         }
     }
