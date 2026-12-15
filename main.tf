@@ -4,9 +4,10 @@
 # This allows team members to work with a shared remote state.
 terraform {
   backend "s3" {
-    bucket = "raghul-devops-terraform-state-2026" //Which S3 bucket stores the state
-    key    = "terraform.tfstate"                  //Where the state is stored inside the bucket
-    region = "ap-south-1"
+    bucket  = "raghul-terraform-state-269272823801"
+    key     = "terraform-aws-infra/terraform.tfstate"
+    region  = "ap-south-1"
+    encrypt = true
   }
 }
 
